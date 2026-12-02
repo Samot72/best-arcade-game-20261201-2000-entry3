@@ -1,8 +1,8 @@
 # Comet Courier
 
-[![Competition](https://img.shields.io/badge/make.fun-best--arcade--game-blue)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![Play](https://img.shields.io/badge/play-Comet%20Courier-green)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![Bounty](https://img.shields.io/badge/bounty-%24100-orange)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/Samot72/best-arcade-game-20261201-2000-entry3/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/Samot72/best-arcade-game-20261201-2000-entry3/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 An original arcade game built for the make.fun competition
 [best-arcade-game-20261201-2000](https://make.fun/c/best-arcade-game-20261201-2000).
